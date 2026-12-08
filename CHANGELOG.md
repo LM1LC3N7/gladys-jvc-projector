@@ -10,6 +10,10 @@ the notes of the version's GitHub Release.
 
 ## [Unreleased]
 
+### Changed
+
+- Trademark notice for JVC (no logo: the terms of use of JVCKENWOOD require prior written consent to use its logo marks)
+
 ## [0.1.3] - 2026-12-03
 
 ### Security

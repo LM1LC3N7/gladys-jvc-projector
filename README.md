@@ -81,9 +81,6 @@ the real handlers against the SDK's fake Gladys.
   [LM1LC3N7/gladys-panasonic-viera](https://github.com/LM1LC3N7/gladys-panasonic-viera)
   (same author, Apache-2.0).
 
-JVC and D-ILA are trademarks of their owner (JVCKENWOOD Corporation), used
-here only to name the compatible products.
-
 ## Releasing
 
 **Actions → Release → Run workflow** (patch / minor / major): bumps the
@@ -95,3 +92,5 @@ the multi-arch image to GHCR and publishes the GitHub Release. The
 
 Apache-2.0, see [LICENSE](LICENSE). Third-party notices (pyjvcprojector,
 MIT): [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+
+JVC and its logo are trademarks of JVCKENWOOD Corporation. This integration is unofficial and is not affiliated with, endorsed or sponsored by JVCKENWOOD Corporation.

@@ -182,3 +182,4 @@ up to date at the end of every milestone.
     budget is a timeout (no 30-minute stop).
 - No network discovery: JVC projectors announce nothing pyjvcprojector or
   Home Assistant browses; the addresses are typed.
+- 2026-12-08 — Logo: forbidden; https://www.jvckenwood.com/en/term/ (About Trademarks: prior written consent of JVCKENWOOD required to use any trademark or logo mark, except where the law allows); no brand kit or press page found; holder read in the footer of https://www.jvc.com/: JVCKENWOOD Corporation; trademark notice added (replaces the earlier JVC / D-ILA sentence).

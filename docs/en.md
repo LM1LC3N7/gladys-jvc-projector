@@ -130,3 +130,5 @@ local network.
   yet.
 - One password for all the projectors.
 - Never tested with a real projector: real answers may differ.
+
+JVC and its logo are trademarks of JVCKENWOOD Corporation. This integration is unofficial and is not affiliated with, endorsed or sponsored by JVCKENWOOD Corporation.

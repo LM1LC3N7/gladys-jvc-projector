@@ -139,3 +139,5 @@ votre réseau local.
 - Un seul mot de passe pour tous les projecteurs.
 - Jamais testé avec un vrai projecteur : les réponses réelles peuvent
   différer.
+
+JVC et son logo sont des marques de JVCKENWOOD Corporation. Cette intégration est non officielle, sans lien avec JVCKENWOOD Corporation ni approuvée par JVCKENWOOD Corporation.
